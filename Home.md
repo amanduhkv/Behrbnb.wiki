@@ -1,0 +1,13 @@
+# Welcome to the Behrbnb Wiki!
+Here you'll find details on cloning Airbnb.
+
+## [API Documentation](https://github.com/amanduhkv/Behrbnb#api-documentation)
+These are the API routes that are used to interact with the database.
+
+## [Database Schema](https://github.com/amanduhkv/Behrbnb#database-schema-design)
+The schema of the SQLite3 database.
+
+## Feature List
+
+## Redux Store Shape
+Pseudo code for the Redux store state.
