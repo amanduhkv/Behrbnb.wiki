@@ -10,5 +10,5 @@ The schema of the SQLite3 database.
 ## [Feature List](https://github.com/amanduhkv/Behrbnb/wiki/Feature-List) 
 A list of features within the Airbnb clone.
 
-## Redux Store Shape
+## [Redux Store State](https://github.com/amanduhkv/Behrbnb/wiki/Redux-Store-State)
 Pseudo code for the Redux store state.
