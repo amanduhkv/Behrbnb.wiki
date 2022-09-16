@@ -7,7 +7,7 @@ These are the API routes that are used to interact with the database.
 ## [Database Schema](https://github.com/amanduhkv/Behrbnb/wiki/Database-Schema)
 The schema of the SQLite3 database.
 
-## Feature List
+## [Feature List](https://github.com/amanduhkv/Behrbnb/wiki/Feature-List) 
 
 ## Redux Store Shape
 Pseudo code for the Redux store state.
