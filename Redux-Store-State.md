@@ -44,20 +44,5 @@ store = {
     },
   },
   // HINT: This may have different response structures based on a certain criteria. (Check your API Docs!)
-  spotBookings: {
-    [bookingId]: {
-      bookingData,
-    },
-    optionalOrderedList: [],
-  },
-  userBookings: {
-    [bookingId]: {
-      bookingData,
-      Spot: {
-        spotData,
-      },
-    },
-    optionalOrderedList: [],
-  },
 };
 ```
